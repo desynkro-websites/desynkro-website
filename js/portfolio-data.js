@@ -381,6 +381,12 @@ const portfolioData = [
         title: 'Favorite Projects',
         items: [
           {
+            name: 'RepoHerder',
+            desc: 'A tiny self-hosted web app that keeps local copies of your favorite GitHub repositories up to date.',
+            lang: 'Go',
+            url: 'https://github.com/DeSynkro/RepoHerder'
+          },
+          {
             name: 'lan-party',
             desc: 'A LAN cable across the internet. One port. Your friends. Nothing else.',
             lang: 'Go',

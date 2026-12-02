@@ -1,5 +1,8 @@
 # Changelog
 
+## v20261202
+- Added RepoHerder to Favorite Projects
+
 ## v20261119.2
 - Migrated social links and GitHub-hosted project links from Codeberg to GitHub
 - Added lan-party, opencode-plugin-switch, and rac-rs-features to the Coding portfolio
